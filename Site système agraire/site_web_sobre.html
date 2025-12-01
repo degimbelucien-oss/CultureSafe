@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projet – Page Sobre</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(180deg, #f9f0d9, #ffffff);
+    }
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #ddd;
+      padding: 20px;
+      text-align: center;
+    }
+    header img {
+      max-height: 70px;
+    }
+    .container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+    }
+    video {
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+    video:hover {
+      transform: scale(1.02);
+    }
+    .helpdesk {
+      text-align: right;
+      margin-top: 10px;
+      padding-right: 10px;
+    }
+    .helpdesk a {
+      color: #005bbb;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .helpdesk a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="/mnt/data/960a1eea-83d6-44d6-8d89-294c15964d4c.jpeg" alt="Logo du projet" /> />
+  </header>
+
+  <div class="container">
+    <p style="font-size: 1.2em; font-weight: bold; color: #003b7a; margin-bottom: 20px;">
+      Veuillez nous excuser, le site est actuellement en maintenance.<br>
+      Nous essayons de régler le problème au plus vite.<br>
+      Si le problème persiste, veuillez contacter le HelpDesk.
+    </p>
+
+    <video autoplay muted loop controls>
+      <source src="https://studies.uclouvain.be/maintenance_static/vid/logo_maintenance.mp4" type="video/mp4" />
+      Votre navigateur ne supporte pas la lecture vidéo.
+    </video>
+
+    <div class="helpdesk">
+      <!-- Mets ici le lien que tu veux -->
+      <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0">help desk</a>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Projet – Page Sobre</title>
+<style>
+/* Couleurs globales et lisibilité */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #000; /* Texte noir */
+  /* Fond du site, proche de #fcf1dd, avec un très léger dégradé pour la profondeur */
+  background: linear-gradient(180deg, #fcf1dd 0%, #f7ead5 100%);
+}
+
+/* Bande supérieure (header) */
+header {
+  background-color: #fcf1dd; /* Couleur demandée */
+  border-bottom: 1px solid #ddd;
+  padding: 24px; /* un peu plus d'air */
+  text-align: center;
+}
+header img {
+  max-height: 150px; /* logo plus grand */
+}
+
+/* Conteneur principal */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Vidéo */
+video {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+video:hover {
+  transform: scale(1.02);
+}
+
+/* Zone helpdesk */
+.helpdesk {
+  text-align: right;
+  margin-top: 10px;
+  padding-right: 10px;
+}
+.helpdesk a {
+  color: #000; /* lien noir pour cohérence */
+  text-decoration: none;
+  font-weight: bold;
+}
+.helpdesk a:hover {
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.jpeg" alt="Logo du projet">
+</header>
+
+<div class="container">
+  <!-- Texte noir par défaut via body; on retire la couleur inline pour éviter le bleu -->
+  <p style="font-size: 1.2em; font-weight: bold; margin-bottom: 20px;">
+    Veuillez nous excuser, le site est actuellement en maintenance.<br>
+    Nous essayons de régler le problème au plus vite.<br>
+    Si le problème persiste, veuillez contacter le HelpDesk.
+  </p>
+
+  <video autoplay muted loop controls>
+    <source src="https://studies.uclouvain.be/maintenance_static/vid/logo_maintenance.mp4" type="video/mp4" />
+    Votre navigateur ne supporte pas la lecture vidéo.
+  </video>
+
+  <div class="helpdesk">
+    <!-- Mets ici le lien que tu veux -->
+    <a href="https://www.youtube.com/watch?v=xvFZjo5PgG0">help desk</a>
+  </div>
+</div>
+</body>
+</html>
